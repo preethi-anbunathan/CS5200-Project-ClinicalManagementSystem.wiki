@@ -21,6 +21,7 @@ The clinical management system aims at reducing the average time taken to regist
 3.	Administrator
 4.      Flicker API 
 
+### **USE CASES**
 ### **GOALS ACCOMPLISHED BY USERS**
 
  
